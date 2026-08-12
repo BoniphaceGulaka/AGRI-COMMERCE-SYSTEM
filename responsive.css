@@ -1,0 +1,72 @@
+/* =========== Responsive Tweaks =========== */
+
+/* Extra small devices (phones, less than 576px) */
+@media (max-width: 575.98px) {
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+    .hero-section p {
+        font-size: 1rem;
+    }
+    .product-card .card-img-top {
+        height: 140px;
+    }
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    .dashboard-card {
+        padding: 1rem;
+    }
+    .navbar-brand span {
+        font-size: 1.2rem;
+    }
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .product-card .card-img-top {
+        height: 160px;
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .product-card .card-img-top {
+        height: 180px;
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .product-card .card-img-top {
+        height: 200px;
+    }
+}
+
+/* Fix for sticky sidebar in admin panel */
+@media (min-width: 992px) {
+    .admin-sidebar {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow-y: auto;
+    }
+}
+
+/* Print styles */
+@media print {
+    .no-print,
+    .navbar,
+    .footer,
+    .btn {
+        display: none !important;
+    }
+    body {
+        background: white;
+        font-size: 12pt;
+    }
+    .container {
+        width: 100%;
+        max-width: 100%;
+    }
+}
